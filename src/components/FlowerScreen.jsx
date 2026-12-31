@@ -63,7 +63,7 @@ export default function FlowerScreen({ onRestart }) {
     });
   }, []);
 
-  const petalEmojis = ['✨', '💙', '🎉', '⭐', '💫', '🎂', '🤍'];
+  const petalEmojis = ['✨', '💙', '🎉', '⭐', '💫', '🎆', '🤍'];
 
   return (
     <div className="stage" ref={containerRef} style={{ position: 'relative', overflow: 'hidden', padding: '20px 14px' }}>
@@ -157,7 +157,7 @@ export default function FlowerScreen({ onRestart }) {
           >
             <img
               src="/bucket%20bunga%202%20no%20bg.png"
-              alt="Flowers for my Pretty Girl"
+              alt="Flowers for Pasya"
               style={{
                 width: '100%',
                 maxWidth: landscapeMode ? '180px' : '220px',
@@ -215,7 +215,7 @@ export default function FlowerScreen({ onRestart }) {
               textAlign: 'left',
             }}>
               <p style={{ marginBottom: 12, fontWeight: 500 }}>
-                Selamat ulang tahun yang ke-16, Pasya. Semoga di usia yang baru ini, kamu selalu dikelilingi kebahagiaan, kedamaian, kesehatan, dan orang-orang yang tulus mendukungmu. Terus bersinar dan nikmati setiap momen indah di sweet sixteen-mu! ✨💙
+                Selamat Tahun Baru 2027, Pasya. Semoga di tahun yang baru ini, kamu selalu dikelilingi kebahagiaan, kedamaian, kesehatan, dan orang-orang yang tulus mendukungmu. Terus bersinar dan nikmati setiap momen indah di tahun 2027! ✨🎆
               </p>
               
               <div style={{
@@ -227,7 +227,7 @@ export default function FlowerScreen({ onRestart }) {
                 color: '#1e40af',
                 lineHeight: 1.35,
               }}>
-                Selamat Ulang Tahun ke-16, Pasya ✨💙
+                Selamat Tahun Baru 2027, Pasya ✨💙
               </div>
             </div>
 

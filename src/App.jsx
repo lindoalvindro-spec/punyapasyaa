@@ -5,17 +5,16 @@ import PinScreen from './components/PinScreen';
 import PuzzleScreen from './components/PuzzleScreen';
 import LoveLetter from './components/LoveLetter';
 import FlowerScreen from './components/FlowerScreen';
-import BirthdayCake from './components/BirthdayCake';
 import MemoryGallery from './components/MemoryGallery';
-import BirthdayWishCard from './components/BirthdayWishCard';
+import NewYearWishCard from './components/NewYearWishCard';
 import SpotifyPlayer from './components/SpotifyPlayer';
 
-const SWEET16_EMOJIS = ['✨', '💙', '🎂', '⭐', '💫', '🎉', '🎈', '🌟', '🤍'];
+const NEW_YEAR_EMOJIS = ['✨', '💙', '🎆', '⭐', '💫', '🎉', '🎊', '🌟', '🤍'];
 
 function FloatingHearts() {
   const hearts = Array.from({ length: 14 }, (_, i) => ({
     id: i,
-    emoji: SWEET16_EMOJIS[i % SWEET16_EMOJIS.length],
+    emoji: NEW_YEAR_EMOJIS[i % NEW_YEAR_EMOJIS.length],
     left: `${5 + Math.random() * 90}%`,
     dur: `${7 + Math.random() * 6}s`,
     delay: `${Math.random() * 8}s`,
@@ -43,7 +42,7 @@ function FloatingHearts() {
 }
 
 export default function App() {
-  // Flow: splash → pin → puzzle → letter → cake → gallery → wishcard → flower
+  // Flow: splash → pin → puzzle → letter → gallery → wishcard → flower
   const [stage, setStage] = useState('splash');
   const stageRef = useRef(null);
 
@@ -99,16 +98,13 @@ export default function App() {
           <PuzzleScreen onComplete={() => transitionTo('letter')} />
         )}
         {stage === 'letter' && (
-          <LoveLetter onNext={() => transitionTo('cake')} />
-        )}
-        {stage === 'cake' && (
-          <BirthdayCake onShowGallery={() => transitionTo('gallery')} />
+          <LoveLetter onNext={() => transitionTo('gallery')} />
         )}
         {stage === 'gallery' && (
           <MemoryGallery onNext={() => transitionTo('wishcard')} />
         )}
         {stage === 'wishcard' && (
-          <BirthdayWishCard onNext={() => transitionTo('flower')} onRestart={() => transitionTo('splash')} />
+          <NewYearWishCard onNext={() => transitionTo('flower')} onRestart={() => transitionTo('splash')} />
         )}
         {stage === 'flower' && (
           <FlowerScreen onRestart={() => transitionTo('splash')} />

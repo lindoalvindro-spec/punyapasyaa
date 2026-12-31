@@ -3,7 +3,7 @@ import { Download, RotateCcw, Sparkles, Crown, ArrowRight } from 'lucide-react';
 import gsap from 'gsap';
 import confetti from 'canvas-confetti';
 
-export default function BirthdayWishCard({ onNext, onRestart }) {
+export default function NewYearWishCard({ onNext, onRestart }) {
   const cardRef = useRef(null);
   const frameRef = useRef(null);
 
@@ -40,7 +40,7 @@ export default function BirthdayWishCard({ onNext, onRestart }) {
     setTimeout(() => {
       confetti({
         particleCount: 100, spread: 100, origin: { y: 0.55 },
-        colors: ['#c83b64', '#e85d88', '#f497b5', '#d4a359', '#ffffff'],
+        colors: ['#3b82f6', '#7a9a60', '#93c5fd', '#fde68a', '#ffffff'],
         gravity: 0.7, scalar: 0.9,
       });
     }, 800);
@@ -73,7 +73,7 @@ export default function BirthdayWishCard({ onNext, onRestart }) {
               filter: 'drop-shadow(0 4px 8px rgba(0,0,0,0.1))'
             }} onError={(e) => e.target.style.display = 'none'} />
 
-            {/* Pink Hearts Cluster (Top Right Corner) */}
+            {/* Hearts Cluster (Top Right Corner) */}
             <img src="/gambar 13 no bg 1.png" alt="Hearts" className="reveal-el" style={{
               position: 'absolute', top: 10, right: 10, width: 75,
               opacity: 0.9, pointerEvents: 'none', zIndex: 10,
@@ -124,7 +124,7 @@ export default function BirthdayWishCard({ onNext, onRestart }) {
               fontFamily: 'var(--font-cute)', fontSize: '0.8rem', color: '#4a6b34',
               letterSpacing: 2.5, textTransform: 'uppercase', marginBottom: 4, fontWeight: 700
             }}>
-              Kartu Ucapan Sweet 16 ✨🎂
+              Kartu Ucapan Tahun Baru 2027 ✨🎆
             </h3>
             
             <div className="reveal-el" style={{ textAlign: 'center', marginBottom: 18 }}>
@@ -136,7 +136,7 @@ export default function BirthdayWishCard({ onNext, onRestart }) {
               </h1>
             </div>
 
-            {/* Gold Accent Divider */}
+            {/* Accent Divider */}
             <div className="reveal-el" style={{
               width: 50, height: 1.5, background: '#7a9a60', margin: '0 auto 20px', opacity: 0.8
             }} />
@@ -146,16 +146,16 @@ export default function BirthdayWishCard({ onNext, onRestart }) {
               fontFamily: 'var(--font-body)', fontSize: '0.86rem', color: 'var(--berry-light)',
               lineHeight: 1.7, marginBottom: 24, fontStyle: 'italic', padding: '0 6px'
             }}>
-              "Selamat ulang tahun yang ke-16, Pasya. Semoga setiap langkahmu selalu dipenuhi kebahagiaan, kesehatan, hal-hal baik, dan semua impianmu tercapai satu per satu."
+              "Selamat Tahun Baru 2027, Pasya. Semoga di tahun yang baru ini, setiap langkahmu selalu dipenuhi kebahagiaan, kesehatan, hal-hal baik, dan semua impianmu tercapai satu per satu."
             </p>
 
             {/* Sign Off */}
             <div className="reveal-el" style={{ marginBottom: 10 }}>
               <p style={{ fontSize: '0.72rem', color: '#4a6b34', marginBottom: 4, textTransform: 'uppercase', letterSpacing: 1.2, fontWeight: 700 }}>
-                With Best Wishes & Warm Prayers ✨💙
+                With Best Wishes & Warm Prayers ✨🎆
               </p>
               <p style={{ fontFamily: 'var(--font-display)', fontSize: '1.7rem', color: '#1e40af' }}>
-                Happy 16th Birthday, Pasya ✨
+                Happy New Year 2027, Pasya ✨
               </p>
             </div>
 

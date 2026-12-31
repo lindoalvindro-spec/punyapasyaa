@@ -94,7 +94,7 @@ export default function PuzzleScreen({ onComplete }) {
             fontFamily: 'var(--font-cute)', fontSize: '0.85rem', color: '#2563eb', 
             fontWeight: 600, opacity: 0.9
           }}>
-            Susun potongan kenangan untuk membuka surat buat Pasya 💙
+            Susun potongan kenangan untuk membuka surat Tahun Baru buat Pasya 💙
           </p>
         </div>
 

@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Heart, ArrowRight, Sparkles, Quote } from 'lucide-react';
 import gsap from 'gsap';
 
-// ─── 💌 Tab 1: Surat Content (High-End Romantic Birthday Letter) ───
+// ─── 💌 Tab 1: Surat Content (Warm New Year Letter) ───
 function LetterTab() {
   const containerRef = useRef(null);
   const itemsRef = useRef([]);
@@ -57,7 +57,7 @@ function LetterTab() {
         }}>
           <Sparkles size={13} color="#2563eb" />
           <span style={{ fontFamily: 'var(--font-cute)', fontSize: '0.78rem', fontWeight: 700, color: '#1e40af', letterSpacing: '0.5px' }}>
-            HAPPY 16TH BIRTHDAY, PASYA ✨🎂
+            HAPPY NEW YEAR 2027, PASYA ✨🎆
           </span>
         </div>
 
@@ -72,12 +72,12 @@ function LetterTab() {
 
       {/* Paragraph 1 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500, letterSpacing: '0.2px' }}>
-        Selamat ulang tahun yang ke-16, Pasya! Nggak terasa ya, kamu sudah masuk usia sweet sixteen — fase baru yang pastinya bakal penuh cerita, pengalaman seru, dan impian yang makin besar.
+        Selamat Tahun Baru 2027, Pasya! Nggak terasa ya, kita sudah sampai di penghujung tahun dan siap membuka lembaran baru — tahun yang pastinya bakal penuh cerita, pengalaman seru, dan impian yang makin besar.
       </p>
 
       {/* Paragraph 2 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 16, fontWeight: 500 }}>
-        Terima kasih sudah jadi pribadi yang seru, hangat, dan selalu bisa bikin suasana jadi lebih hidup. Dari momen random sampai foto-foto konyol bareng, semuanya selalu berhasil bikin senyum.
+        Terima kasih sudah jadi pribadi yang seru, hangat, dan selalu bisa bikin suasana jadi lebih hidup sepanjang tahun kemarin. Dari momen random sampai foto-foto konyol bareng, semuanya selalu berhasil bikin senyum.
       </p>
 
       {/* Quote Highlight Box */}
@@ -101,14 +101,14 @@ function LetterTab() {
             lineHeight: 1.75,
             fontWeight: 600,
           }}>
-            "Semoga di usia 16 ini, setiap langkahmu selalu ringan, hal-hal baik mudah datang menghampirimu, dan semua yang kamu perjuangkan pelan-pelan jadi kenyataan."
+            "Semoga di tahun 2027 ini, setiap langkahmu selalu ringan, hal-hal baik mudah datang menghampirimu, dan semua yang kamu perjuangkan pelan-pelan jadi kenyataan."
           </p>
         </div>
       </div>
 
       {/* Paragraph 3 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500 }}>
-        Jangan pernah takut buat bermimpi tinggi, tetap jadi Pasya yang apa adanya, sehat selalu, dan jangan lupa bahagia di setiap prosesnya. Enjoy your sweet sixteen! 🎉✨
+        Jangan pernah takut buat bermimpi tinggi, tetap jadi Pasya yang apa adanya, sehat selalu, dan jangan lupa bahagia di setiap prosesnya. Let's make 2027 unforgettable! 🎉✨
       </p>
 
       {/* Handwritten Sign-Off Card */}
@@ -123,7 +123,7 @@ function LetterTab() {
           fontFamily: 'var(--font-display)', fontSize: '1.35rem', color: '#1e40af',
           lineHeight: 1.35, margin: 0, fontWeight: 700
         }}>
-          Selamat Ulang Tahun yang ke-16, Pasya ✨💙
+          Selamat Tahun Baru 2027, Pasya ✨🎆
         </p>
       </div>
     </div>
@@ -152,8 +152,8 @@ function ImpianTab() {
     {
       icon: '🎉',
       badge: 'WISH 01',
-      title: 'Sweet Sixteen yang Seru',
-      text: 'Semoga umur 16 ini diisi banyak pengalaman baru yang bikin kamu makin berkembang, makin percaya diri, dan selalu penuh tawa.',
+      title: 'Tahun Baru yang Seru',
+      text: 'Semoga tahun 2027 ini diisi banyak pengalaman baru yang bikin kamu makin berkembang, makin percaya diri, dan selalu penuh tawa.',
       gradient: 'linear-gradient(135deg, rgba(96,165,250,0.2), rgba(163,201,133,0.3))',
     },
     {
@@ -174,7 +174,7 @@ function ImpianTab() {
       icon: '📸',
       badge: 'WISH 04',
       title: 'Momen & Kenangan Baru',
-      text: 'Semoga kita bisa terus kumpul, ketawa bareng hal-hal receh, dan nambah lebih banyak foto kenangan seru ke depannya.',
+      text: 'Semoga di tahun yang baru kita bisa terus kumpul, ketawa bareng hal-hal receh, dan nambah lebih banyak foto kenangan seru ke depannya.',
       gradient: 'linear-gradient(135deg, rgba(59,130,246,0.2), rgba(163,201,133,0.35))',
     },
   ];
@@ -191,7 +191,7 @@ function ImpianTab() {
         <h4 style={{
           fontFamily: 'var(--font-display)', fontSize: '1.4rem', color: '#1e40af',
           lineHeight: 1.2
-        }}>Harapan di Usia 16 ✨</h4>
+        }}>Harapan di Tahun 2027 ✨</h4>
       </div>
 
       {dreams.map((item, i) => (
@@ -247,7 +247,7 @@ function ImpianTab() {
   );
 }
 
-// ─── 🎁 Tab 3: Doa & Pesan Birthday Wishes ───
+// ─── 🎆 Tab 3: Doa & Pesan Tahun Baru ───
 function WishesTab() {
   const containerRef = useRef(null);
   const itemsRef = useRef([]);
@@ -277,16 +277,16 @@ function WishesTab() {
         <h4 style={{
           fontFamily: 'var(--font-display)', fontSize: '1.4rem', color: '#1e40af',
           lineHeight: 1.2
-        }}>Birthday Wishes & Prayers ✨</h4>
+        }}>New Year Wishes & Prayers ✨</h4>
       </div>
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
         {[
-          <span>Semoga di usia 16 ini, Pasya selalu diberikan kesehatan, keselamatan, dan perlindungan di mana pun berada. 🤲🏻💙</span>,
-          <span>Semoga setiap langkah dan keputusanmu selalu dilancarkan serta membawa ke arah yang terbaik. ✨</span>,
-          <span>Semoga makin banyak alasan untuk tersenyum dan makin sedikit hal yang bikin khawatir. 🌟</span>,
+          <span>Semoga di tahun 2027 ini, Pasya selalu diberikan kesehatan, keselamatan, dan perlindungan di mana pun berada. 🤲🏻💙</span>,
+          <span>Semoga setiap langkah dan keputusanmu di tahun yang baru selalu dilancarkan serta membawa ke arah yang terbaik. ✨</span>,
+          <span>Semoga makin banyak alasan untuk tersenyum dan makin sedikit hal yang bikin khawatir sepanjang tahun. 🌟</span>,
           <span>Semoga semua cita-cita, rencana baik, dan doa-doamu satu per satu bisa terwujud dengan indah. 🎉</span>,
-          <span>Tetap jadi diri sendiri yang hangat dan menyenangkan. Happy Sweet 16th Birthday, Pasya! 🎂🎁💫</span>
+          <span>Tetap jadi diri sendiri yang hangat dan menyenangkan. Happy New Year 2027, Pasya! 🎆🎊💫</span>
         ].map((item, i) => (
           <div key={i} ref={(el) => itemsRef.current.push(el)} style={{
             display: 'flex', gap: 12, alignItems: 'flex-start',
@@ -367,7 +367,7 @@ export default function LoveLetter({ onNext }) {
             border: '2px dashed #7a9a60', borderRadius: 6,
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             fontSize: '1.2rem', opacity: 0.85,
-          }}>🎂</div>
+          }}>🎆</div>
 
           {/* Wax Seal */}
           <div ref={sealRef} className="anim-breathe" style={{
@@ -382,10 +382,10 @@ export default function LoveLetter({ onNext }) {
 
           <h2 style={{
             fontFamily: 'var(--font-display)', fontSize: '1.85rem', color: 'var(--berry)', marginBottom: 6,
-          }}>Surat Sweet 16</h2>
+          }}>Surat Tahun Baru</h2>
           <p style={{
             fontFamily: 'var(--font-cute)', fontSize: '0.84rem', color: '#2563eb', fontWeight: 600,
-          }}>Untuk Pasya ✨💙</p>
+          }}>Untuk Pasya ✨🎆</p>
 
           <div style={{
             marginTop: 24, fontSize: '0.75rem', fontWeight: 700,
@@ -411,10 +411,10 @@ export default function LoveLetter({ onNext }) {
             <h1 style={{
               fontFamily: 'var(--font-display)', fontSize: '1.85rem', color: '#1e40af',
               lineHeight: 1.15, marginBottom: 4,
-            }}>Happy Birthday, Pasya! 🎂✨</h1>
+            }}>Happy New Year 2027, Pasya! 🎆✨</h1>
             <p style={{
               fontFamily: 'var(--font-cute)', fontSize: '0.78rem', color: '#4a6b34', fontWeight: 600,
-            }}>Pesan hangat dan doa terbaik di usiamu yang ke-16 💙</p>
+            }}>Pesan hangat dan doa terbaik untuk mengawali tahun yang baru 💙</p>
           </div>
 
           {/* Navigation */}
@@ -439,7 +439,7 @@ export default function LoveLetter({ onNext }) {
 
           {/* CTA Button */}
           <button className="btn-primary" onClick={onNext} style={{ width: '100%', marginTop: 20 }}>
-            Lanjutkan ke Momen Lilin 🕯️ <ArrowRight size={16} />
+            Lihat Galeri Foto 📷 <ArrowRight size={16} />
           </button>
         </div>
       )}

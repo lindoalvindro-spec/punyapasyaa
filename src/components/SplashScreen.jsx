@@ -6,7 +6,7 @@ export default function SplashScreen({ onStart }) {
   const containerRef = useRef(null);
   const photoRef = useRef(null);
   const overlayRef = useRef(null);
-  const num20Ref = useRef(null);
+  const yearRef = useRef(null);
   const badgeRef = useRef(null);
   const line1Ref = useRef(null);
   const line2Ref = useRef(null);
@@ -30,15 +30,15 @@ export default function SplashScreen({ onStart }) {
       0.2
     );
 
-    // Floating Sparkling 20 Entrance
-    tl.fromTo(num20Ref.current,
+    // Floating Sparkling Year Entrance
+    tl.fromTo(yearRef.current,
       { opacity: 0, y: -20, scale: 0.7 },
       { opacity: 1, y: 0, scale: 1, duration: 0.8, ease: 'back.out(2.2)' },
       0.4
     );
 
-    // Continuous Gentle Floating for 20 Badge
-    gsap.to(num20Ref.current, {
+    // Continuous Gentle Floating for Year Badge
+    gsap.to(yearRef.current, {
       y: -8,
       duration: 2,
       repeat: -1,
@@ -46,7 +46,7 @@ export default function SplashScreen({ onStart }) {
       ease: 'sine.inOut',
     });
 
-    // VIP Birthday Badge Entrance
+    // VIP New Year Badge Entrance
     tl.fromTo(badgeRef.current,
       { opacity: 0, y: 15, scale: 0.9 },
       { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: 'back.out(1.6)' },
@@ -60,14 +60,14 @@ export default function SplashScreen({ onStart }) {
       0.8
     );
 
-    // Main Title Line (Sayangku 👑)
+    // Main Title Line (Pasya)
     tl.fromTo(line2Ref.current,
       { opacity: 0, y: 20, scale: 0.95 },
       { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: 'power3.out' },
       1.0
     );
 
-    // Birthday Greeting & Tagline
+    // New Year Greeting & Tagline
     tl.fromTo(line3Ref.current,
       { opacity: 0, scale: 0.85 },
       { opacity: 1, scale: 1, duration: 0.6, ease: 'back.out(1.7)' },
@@ -120,9 +120,9 @@ export default function SplashScreen({ onStart }) {
     { emoji: '⭐', top: '14%', right: '8%', size: '1.2rem' },
     { emoji: '🎉', top: '26%', left: '5%', size: '1.2rem' },
     { emoji: '💙', top: '24%', right: '6%', size: '1.1rem' },
-    { emoji: '🎈', bottom: '20%', left: '8%', size: '1.2rem' },
+    { emoji: '🎊', bottom: '20%', left: '8%', size: '1.2rem' },
     { emoji: '💫', bottom: '18%', right: '7%', size: '1.2rem' },
-    { emoji: '🎂', top: '42%', left: '4%', size: '1rem' },
+    { emoji: '🎆', top: '42%', left: '4%', size: '1rem' },
     { emoji: '🌟', top: '38%', right: '4%', size: '1.2rem' },
   ];
 
@@ -136,7 +136,7 @@ export default function SplashScreen({ onStart }) {
       <img
         ref={photoRef}
         src="/pasya-1.jpg"
-        alt="Happy 16th Birthday Pasya"
+        alt="Happy New Year 2027 Pasya"
         style={{
           position: 'absolute', inset: 0, width: '100%', height: '100%',
           objectFit: 'cover', objectPosition: 'center 28%', opacity: 0,
@@ -174,22 +174,22 @@ export default function SplashScreen({ onStart }) {
         >{s.emoji}</span>
       ))}
 
-      {/* Main Birthday Exhibition Content */}
+      {/* Main New Year Exhibition Content */}
       <div style={{
         position: 'relative', zIndex: 3, textAlign: 'center',
         padding: '0 20px', maxWidth: 350, width: '100%',
       }}>
 
-        {/* Floating Sparkling 16 Badge */}
-        <div ref={num20Ref} style={{ opacity: 0, marginBottom: 8, display: 'inline-block' }}>
-          <div className="sparkling-20-badge">
+        {/* Floating Sparkling 2027 Badge */}
+        <div ref={yearRef} style={{ opacity: 0, marginBottom: 8, display: 'inline-block' }}>
+          <div className="sparkling-year-badge">
             <span className="sparkle-icon-left">✨</span>
-            <span className="sparkling-20-text">16</span>
-            <span className="sparkle-icon-right">🎂</span>
+            <span className="sparkling-year-text">2027</span>
+            <span className="sparkle-icon-right">🎆</span>
           </div>
         </div>
 
-        {/* VIP Happy Birthday Title Badge */}
+        {/* VIP Happy New Year Title Badge */}
         <div ref={badgeRef} style={{
           display: 'inline-flex', alignItems: 'center', gap: 6,
           padding: '6px 16px', borderRadius: 30, marginBottom: 12,
@@ -199,8 +199,8 @@ export default function SplashScreen({ onStart }) {
           opacity: 0,
         }}>
           <Crown size={14} color="var(--gold-accent)" />
-          <span className="sparkling-birthday-text">
-            Happy Sweet 16th Birthday! ✨
+          <span className="sparkling-newyear-text">
+            Happy New Year 2027! ✨
           </span>
         </div>
 
@@ -210,7 +210,7 @@ export default function SplashScreen({ onStart }) {
           color: 'rgba(224,242,254,0.9)', letterSpacing: '1.8px', textTransform: 'uppercase',
           marginBottom: 4, opacity: 0,
         }}>
-          Special Birthday Gift For
+          Special New Year Gift For
         </p>
 
         {/* Main Title: Pasya */}
@@ -222,15 +222,15 @@ export default function SplashScreen({ onStart }) {
           Pasya
         </h1>
 
-        {/* Birthday Wish Box & Tagline */}
+        {/* New Year Wish Box & Tagline */}
         <div ref={line3Ref} style={{ opacity: 0 }}>
-          <div className="birthday-greeting-box">
+          <div className="newyear-greeting-box">
             <p style={{
               fontFamily: 'var(--font-display)', fontSize: '1.25rem',
               color: '#dcfce7', margin: 0, lineHeight: 1.3,
               textShadow: '0 2px 10px rgba(0,0,0,0.5)',
             }}>
-              "Selamat Ulang Tahun yang ke-16, Pasya" ✨💙
+              "Selamat Tahun Baru 2027, Pasya" ✨🎆
             </p>
           </div>
 
@@ -239,7 +239,7 @@ export default function SplashScreen({ onStart }) {
             color: '#bfdbfe', fontWeight: 600, marginBottom: 20,
             letterSpacing: '0.5px'
           }}>
-            Kumpulan Momen, Tawa & Kenangan Spesial 🎉📸
+            Kumpulan Momen, Tawa & Kenangan Sepanjang Tahun 🎉📸
           </p>
         </div>
 
@@ -260,7 +260,7 @@ export default function SplashScreen({ onStart }) {
           onPointerUp={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
           onPointerLeave={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
         >
-          Buka Kado Ulang Tahun ✨
+          Buka Kado Tahun Baru ✨
         </button>
 
       </div>
