@@ -116,14 +116,14 @@ export default function SplashScreen({ onStart }) {
   };
 
   const sparkleData = [
-    { emoji: '🍵', top: '8%', left: '7%', size: '1.3rem' },
-    { emoji: '🍃', top: '14%', right: '8%', size: '1.2rem' },
+    { emoji: '✨', top: '8%', left: '7%', size: '1.3rem' },
+    { emoji: '⭐', top: '14%', right: '8%', size: '1.2rem' },
     { emoji: '🎉', top: '26%', left: '5%', size: '1.2rem' },
     { emoji: '💙', top: '24%', right: '6%', size: '1.1rem' },
-    { emoji: '🌿', bottom: '20%', left: '8%', size: '1.2rem' },
+    { emoji: '🎈', bottom: '20%', left: '8%', size: '1.2rem' },
     { emoji: '💫', bottom: '18%', right: '7%', size: '1.2rem' },
-    { emoji: '🍵', top: '42%', left: '4%', size: '1rem' },
-    { emoji: '✨', top: '38%', right: '4%', size: '1.2rem' },
+    { emoji: '🎂', top: '42%', left: '4%', size: '1rem' },
+    { emoji: '🌟', top: '38%', right: '4%', size: '1.2rem' },
   ];
 
   return (
@@ -132,16 +132,16 @@ export default function SplashScreen({ onStart }) {
       display: 'flex', flexDirection: 'column', alignItems: 'center',
       justifyContent: 'center', overflow: 'hidden', padding: '16px 0',
     }}>
-      {/* Background Hero Photo (james 1.jfif) */}
+      {/* Background Hero Photo */}
       <img
         ref={photoRef}
-        src="/james 1.jfif"
-        alt="Happy Birthday Sayangku"
+        src="/pasya-1.jpg"
+        alt="Happy 16th Birthday Pasya"
         style={{
           position: 'absolute', inset: 0, width: '100%', height: '100%',
-          objectFit: 'cover', opacity: 0,
+          objectFit: 'cover', objectPosition: 'center 28%', opacity: 0,
         }}
-        onError={(e) => { e.target.src = '/james 1.jfif'; }}
+        onError={(e) => { e.target.src = '/pasya-1.jpg'; }}
       />
 
       {/* Luxury Dark Gradient Overlay for Maximum Readability */}
@@ -180,12 +180,12 @@ export default function SplashScreen({ onStart }) {
         padding: '0 20px', maxWidth: 350, width: '100%',
       }}>
 
-        {/* Floating Sparkling 100 Badge */}
+        {/* Floating Sparkling 16 Badge */}
         <div ref={num20Ref} style={{ opacity: 0, marginBottom: 8, display: 'inline-block' }}>
           <div className="sparkling-20-badge">
             <span className="sparkle-icon-left">✨</span>
-            <span className="sparkling-20-text">21</span>
-            <span className="sparkle-icon-right">🍵</span>
+            <span className="sparkling-20-text">16</span>
+            <span className="sparkle-icon-right">🎂</span>
           </div>
         </div>
 
@@ -200,7 +200,7 @@ export default function SplashScreen({ onStart }) {
         }}>
           <Crown size={14} color="var(--gold-accent)" />
           <span className="sparkling-birthday-text">
-            Happy 21st Birthday! 🍵✨
+            Happy Sweet 16th Birthday! ✨
           </span>
         </div>
 
@@ -210,16 +210,16 @@ export default function SplashScreen({ onStart }) {
           color: 'rgba(224,242,254,0.9)', letterSpacing: '1.8px', textTransform: 'uppercase',
           marginBottom: 4, opacity: 0,
         }}>
-          Special Exhibition Dedicated To
+          Special Birthday Gift For
         </p>
 
-        {/* Main Title: James */}
+        {/* Main Title: Pasya */}
         <h1 ref={line2Ref} style={{
-          fontFamily: 'var(--font-display)', fontSize: '2.5rem', color: '#fff',
+          fontFamily: 'var(--font-display)', fontSize: '2.7rem', color: '#fff',
           lineHeight: 1.15, marginBottom: 10, opacity: 0,
           textShadow: '0 4px 20px rgba(59, 130, 246, 0.7), 0 0 35px rgba(122, 154, 96, 0.5)',
         }}>
-          James
+          Pasya
         </h1>
 
         {/* Birthday Wish Box & Tagline */}
@@ -230,7 +230,7 @@ export default function SplashScreen({ onStart }) {
               color: '#dcfce7', margin: 0, lineHeight: 1.3,
               textShadow: '0 2px 10px rgba(0,0,0,0.5)',
             }}>
-              "Selamat Ulang Tahun yang ke-21, James" 🍵✨
+              "Selamat Ulang Tahun yang ke-16, Pasya" ✨💙
             </p>
           </div>
 
@@ -239,7 +239,7 @@ export default function SplashScreen({ onStart }) {
             color: '#bfdbfe', fontWeight: 600, marginBottom: 20,
             letterSpacing: '0.5px'
           }}>
-            A Special Dedicated Collection of Moments & Memories 🌿✨
+            Kumpulan Momen, Tawa & Kenangan Spesial 🎉📸
           </p>
         </div>
 
@@ -260,7 +260,7 @@ export default function SplashScreen({ onStart }) {
           onPointerUp={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
           onPointerLeave={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
         >
-          Jelajahi Galeri Ulang Tahun 🍃
+          Buka Kado Ulang Tahun ✨
         </button>
 
       </div>

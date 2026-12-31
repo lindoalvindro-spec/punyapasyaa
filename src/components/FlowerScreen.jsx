@@ -63,7 +63,7 @@ export default function FlowerScreen({ onRestart }) {
     });
   }, []);
 
-  const petalEmojis = ['🍵', '🍃', '🌿', '💙', '✨', '🍵', '🌱'];
+  const petalEmojis = ['✨', '💙', '🎉', '⭐', '💫', '🎂', '🤍'];
 
   return (
     <div className="stage" ref={containerRef} style={{ position: 'relative', overflow: 'hidden', padding: '20px 14px' }}>
@@ -198,7 +198,7 @@ export default function FlowerScreen({ onRestart }) {
                 letterSpacing: '-0.5px',
                 textShadow: '0 2px 10px rgba(59, 130, 246, 0.2)',
               }}>
-                James 🍵✨
+                Pasya ✨💙
               </h2>
             </div>
 
@@ -215,7 +215,7 @@ export default function FlowerScreen({ onRestart }) {
               textAlign: 'left',
             }}>
               <p style={{ marginBottom: 12, fontWeight: 500 }}>
-                Selamat ulang tahun yang ke-21, James. Semoga di usia yang baru ini, kamu senantiasa dikelilingi kebahagiaan, kedamaian, dan kehangatan. Terima kasih atas segala kebaikan dan inspirasi yang kamu hadirkan. 🍵✨
+                Selamat ulang tahun yang ke-16, Pasya. Semoga di usia yang baru ini, kamu selalu dikelilingi kebahagiaan, kedamaian, kesehatan, dan orang-orang yang tulus mendukungmu. Terus bersinar dan nikmati setiap momen indah di sweet sixteen-mu! ✨💙
               </p>
               
               <div style={{
@@ -227,7 +227,7 @@ export default function FlowerScreen({ onRestart }) {
                 color: '#1e40af',
                 lineHeight: 1.35,
               }}>
-                Selamat Ulang Tahun Ke-21, James 🍵✨
+                Selamat Ulang Tahun ke-16, Pasya ✨💙
               </div>
             </div>
 

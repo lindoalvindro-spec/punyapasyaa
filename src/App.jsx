@@ -10,12 +10,12 @@ import MemoryGallery from './components/MemoryGallery';
 import BirthdayWishCard from './components/BirthdayWishCard';
 import SpotifyPlayer from './components/SpotifyPlayer';
 
-const MATCHA_BLUE_EMOJIS = ['🍵', '🌿', '🍃', '💙', '✨', '🍵', '🌱', '🧋', '☘️'];
+const SWEET16_EMOJIS = ['✨', '💙', '🎂', '⭐', '💫', '🎉', '🎈', '🌟', '🤍'];
 
 function FloatingHearts() {
   const hearts = Array.from({ length: 14 }, (_, i) => ({
     id: i,
-    emoji: MATCHA_BLUE_EMOJIS[i % MATCHA_BLUE_EMOJIS.length],
+    emoji: SWEET16_EMOJIS[i % SWEET16_EMOJIS.length],
     left: `${5 + Math.random() * 90}%`,
     dur: `${7 + Math.random() * 6}s`,
     delay: `${Math.random() * 8}s`,
@@ -80,7 +80,7 @@ export default function App() {
       {/* Background Layer (visible on non-splash stages) */}
       {stage !== 'splash' && (
         <div className="bg-layer">
-          <img src="/background.jpg" alt="" className="bg-layer__image" />
+          <img src="/background%20bunga.jpg" alt="" className="bg-layer__image" />
           <div className="bg-gradient" />
         </div>
       )}

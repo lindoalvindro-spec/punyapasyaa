@@ -5,7 +5,7 @@ import gsap from 'gsap';
 export default function PinScreen({ onUnlock }) {
   const [pin, setPin] = useState('');
   const [error, setError] = useState(false);
-  const correctPin = '111111';
+  const correctPin = '030710';
   const cardRef = useRef(null);
   const dotsRef = useRef([]);
   const lockRef = useRef(null);
@@ -84,13 +84,13 @@ export default function PinScreen({ onUnlock }) {
           fontFamily: 'var(--font-display)', fontSize: '1.75rem', color: 'var(--berry)',
           textAlign: 'center', lineHeight: 1.2, marginBottom: 4,
         }}>
-          Akses Galeri Spesial 🍵✨
+          Akses Kado Spesial ✨💙
         </h1>
         <p style={{
           fontFamily: 'var(--font-cute)', fontSize: '0.82rem', color: '#2563eb',
           textAlign: 'center', fontWeight: 600, marginBottom: 22, opacity: 0.9,
         }}>
-          Masukkan kode sandi akses 🍵
+          Masukkan kode sandi spesial untuk Pasya 🔐
         </p>
 
         {/* PIN Dots */}
@@ -108,7 +108,7 @@ export default function PinScreen({ onUnlock }) {
                 boxShadow: filled ? '0 4px 16px rgba(59, 130, 246, 0.3)' : 'none',
                 transition: 'all 0.2s ease',
               }}>
-                {filled && <span style={{ fontSize: '0.9rem' }}>🍃</span>}
+                {filled && <span style={{ fontSize: '0.9rem' }}>✨</span>}
               </div>
             );
           })}

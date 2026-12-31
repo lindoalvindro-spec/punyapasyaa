@@ -9,13 +9,14 @@ export default function MemoryGallery({ onNext }) {
   const containerRef = useRef(null);
 
   const exhibits = [
-    { src: '/james 1.jfif', tag: 'EXHIBIT #01', title: 'Handsome Radiance 🌟' },
-    { src: '/james 2.jfif', tag: 'EXHIBIT #02', title: 'Sweet Smile ✨' },
-    { src: '/james 3.jfif', tag: 'EXHIBIT #03', title: 'Cool & Joyful 🌸' },
-    { src: '/james 4.jfif', tag: 'EXHIBIT #04', title: 'Warm Atmosphere ☀️' },
-    { src: '/james 5.jfif', tag: 'EXHIBIT #05', title: 'Precious Moments 💎' },
-    { src: '/james 6.jfif', tag: 'EXHIBIT #06', title: 'Sweet Memories 💖' },
-    { src: '/james 7.jfif', tag: 'EXHIBIT #07', title: 'Favorite View 🌺' },
+    { src: '/pasya-1.jpg', tag: 'EXHIBIT #01', title: 'Duo Kacamata & Kumis 😎', landscape: false },
+    { src: '/pasya-2.jpg', tag: 'EXHIBIT #02', title: 'Photobooth Klasik 📸', landscape: true },
+    { src: '/pasya-3.jpg', tag: 'EXHIBIT #03', title: 'Santai & Kompak ✨', landscape: true },
+    { src: '/pasya-4.jpg', tag: 'EXHIBIT #04', title: 'Pose Paling Ceria 🎉', landscape: true },
+    { src: '/pasya-5.jpg', tag: 'EXHIBIT #05', title: 'Filter Janggut Hati 💙', landscape: false },
+    { src: '/pasya-6.jpg', tag: 'EXHIBIT #06', title: 'Momen Receh & Seru 😆', landscape: false },
+    { src: '/pasya-7.jpg', tag: 'EXHIBIT #07', title: 'Gaya Cool Pasya ⭐', landscape: false },
+    { src: '/pasya-8.jpg', tag: 'EXHIBIT #08', title: 'Candid Terbaik 💫', landscape: false },
   ];
 
   useEffect(() => {
@@ -109,14 +110,14 @@ export default function MemoryGallery({ onNext }) {
         }}>
           <Sparkles size={13} color="#4a6b34" />
           <span style={{ fontSize: '0.72rem', fontWeight: 700, color: '#4a6b34', letterSpacing: 1.5, textTransform: 'uppercase' }}>
-            Galeri Foto & Kenangan 🍵
+            Galeri Foto & Kenangan ✨
           </span>
         </div>
         <h1 style={{
           fontFamily: 'var(--font-display)', fontSize: '2.2rem', color: '#1e40af',
           lineHeight: 1.15, marginBottom: 6, letterSpacing: '-0.5px'
         }}>
-          Galeri Foto James 🍵✨
+          Galeri Kenangan Pasya 💙✨
         </h1>
       </div>
 
@@ -150,19 +151,33 @@ export default function MemoryGallery({ onNext }) {
         {/* Photo Container */}
         <div style={{
           position: 'relative', width: '100%', aspectRatio: '3/4', 
-          borderRadius: 20, overflow: 'hidden', background: 'var(--pink-whisper)',
-          boxShadow: 'inset 0 0 20px rgba(0,0,0,0.1)',
+          borderRadius: 20, overflow: 'hidden', background: '#111827',
+          boxShadow: 'inset 0 0 20px rgba(0,0,0,0.15)',
         }}>
+          {current.landscape && (
+            <img
+              src={current.src}
+              alt=""
+              aria-hidden="true"
+              style={{
+                position: 'absolute', inset: 0, width: '100%', height: '100%',
+                objectFit: 'cover', filter: 'blur(18px) brightness(0.65)',
+                transform: 'scale(1.12)', pointerEvents: 'none'
+              }}
+            />
+          )}
           <img
             id="gallery-photo"
             key={idx}
             src={current.src}
             alt={current.title}
             style={{ 
-              width: '100%', height: '100%', objectFit: 'cover',
+              position: 'relative', zIndex: 1,
+              width: '100%', height: '100%',
+              objectFit: current.landscape ? 'contain' : 'cover',
               transformOrigin: 'center center'
             }}
-            onError={(e) => { e.target.src = '/james 1.jfif'; }}
+            onError={(e) => { e.target.src = '/pasya-1.jpg'; }}
           />
 
           {/* Lightbox Inspect Trigger */}

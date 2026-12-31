@@ -43,8 +43,8 @@ function LetterTab() {
           width: 36, height: 12, background: 'rgba(122,154,96,0.4)',
           borderRadius: 2, backdropFilter: 'blur(4px)', zIndex: 10
         }} />
-        <img src="/james 5.jfif" alt="James" style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-          onError={(e) => { e.target.src = '/james 5.jfif'; }} />
+        <img src="/pasya-5.jpg" alt="Pasya" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 25%' }}
+          onError={(e) => { e.target.src = '/pasya-5.jpg'; }} />
       </div>
 
       {/* Opening Badge Header */}
@@ -56,31 +56,31 @@ function LetterTab() {
           border: '1px solid rgba(96,165,250,0.3)', marginBottom: 8
         }}>
           <Sparkles size={13} color="#2563eb" />
-          <span style={{ fontFamily: 'var(--font-cute)', fontSize: '0.8rem', fontWeight: 700, color: '#1e40af', letterSpacing: '0.5px' }}>
-            HAPPY 21ST BIRTHDAY, JAMES 🍵✨
+          <span style={{ fontFamily: 'var(--font-cute)', fontSize: '0.78rem', fontWeight: 700, color: '#1e40af', letterSpacing: '0.5px' }}>
+            HAPPY 16TH BIRTHDAY, PASYA ✨🎂
           </span>
         </div>
 
-        {/* Romantic Cursive Salutation */}
+        {/* Cursive Salutation */}
         <h3 style={{
           fontFamily: 'var(--font-display)', fontSize: '1.65rem', color: '#1e40af',
           lineHeight: 1.2, margin: '4px 0 10px 0'
         }}>
-          Dearest James,
+          Untuk Pasya,
         </h3>
       </div>
 
       {/* Paragraph 1 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500, letterSpacing: '0.2px' }}>
-        Selamat ulang tahun yang ke-21, James. Semoga setiap langkahmu senantiasa dipenuhi keberkahan, kesehatan, dan kelancaran dalam meraih setiap impian baikmu.
+        Selamat ulang tahun yang ke-16, Pasya! Nggak terasa ya, kamu sudah masuk usia sweet sixteen — fase baru yang pastinya bakal penuh cerita, pengalaman seru, dan impian yang makin besar.
       </p>
 
       {/* Paragraph 2 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 16, fontWeight: 500 }}>
-        Terima kasih telah menjadi pribadi yang hangat dan luar biasa. Bersyukur bisa mengenalmu dan menjadi bagian dari perjalanan yang berharga ini.
+        Terima kasih sudah jadi pribadi yang seru, hangat, dan selalu bisa bikin suasana jadi lebih hidup. Dari momen random sampai foto-foto konyol bareng, semuanya selalu berhasil bikin senyum.
       </p>
 
-      {/* 🌟 Romantic Quote Highlight Box */}
+      {/* Quote Highlight Box */}
       <div ref={(el) => itemsRef.current.push(el)} style={{
         margin: '18px 0',
         padding: '16px 18px',
@@ -101,14 +101,14 @@ function LetterTab() {
             lineHeight: 1.75,
             fontWeight: 600,
           }}>
-            "Setiap momen dan kenangan yang tercipta bersamamu selalu menjadi bagian berharga dalam perjalanan ini. Terima kasih telah hadir dan memberi banyak arti."
+            "Semoga di usia 16 ini, setiap langkahmu selalu ringan, hal-hal baik mudah datang menghampirimu, dan semua yang kamu perjuangkan pelan-pelan jadi kenyataan."
           </p>
         </div>
       </div>
 
       {/* Paragraph 3 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500 }}>
-        Selamat bertambah usia. Semoga di usiamu yang baru ini, kamu senantiasa dikelilingi oleh kebahagiaan, kedamaian, dan orang-orang yang tulus menyayangimu.
+        Jangan pernah takut buat bermimpi tinggi, tetap jadi Pasya yang apa adanya, sehat selalu, dan jangan lupa bahagia di setiap prosesnya. Enjoy your sweet sixteen! 🎉✨
       </p>
 
       {/* Handwritten Sign-Off Card */}
@@ -123,7 +123,7 @@ function LetterTab() {
           fontFamily: 'var(--font-display)', fontSize: '1.35rem', color: '#1e40af',
           lineHeight: 1.35, margin: 0, fontWeight: 700
         }}>
-          Selamat Ulang Tahun yang ke-21, James 🍵✨
+          Selamat Ulang Tahun yang ke-16, Pasya ✨💙
         </p>
       </div>
     </div>
@@ -150,31 +150,31 @@ function ImpianTab() {
 
   const dreams = [
     {
-      icon: '✈️',
-      badge: 'DREAM 01',
-      title: 'Closing The Distance',
-      text: 'Bisa segera ketemu, ngobrol langsung tanpa terhalang layar HP, dan jalan-jalan bareng menghabiskan waktu tanpa perlu buru-buru bilang pamit.',
+      icon: '🎉',
+      badge: 'WISH 01',
+      title: 'Sweet Sixteen yang Seru',
+      text: 'Semoga umur 16 ini diisi banyak pengalaman baru yang bikin kamu makin berkembang, makin percaya diri, dan selalu penuh tawa.',
       gradient: 'linear-gradient(135deg, rgba(96,165,250,0.2), rgba(163,201,133,0.3))',
     },
     {
       icon: '🌟',
-      badge: 'DREAM 02',
-      title: 'Endless Support From Afar',
-      text: 'Meskipun jauh, aku bakal selalu ada buat dengerin cerita kamu, dukung setiap langkah, impian, dan karir James. You will never walk alone.',
+      badge: 'WISH 02',
+      title: 'Makin Dekat dengan Impian',
+      text: 'Apa pun yang lagi kamu kejar sekarang — sekolah, hobi, atau cita-cita — semoga jalannya dimudahkan dan hasilnya bikin kamu bangga.',
       gradient: 'linear-gradient(135deg, rgba(59,130,246,0.2), rgba(220,252,231,0.4))',
     },
     {
-      icon: '📸',
-      badge: 'DREAM 03',
-      title: 'Creating Real Memories',
-      text: 'Bikin momen-momen manis baru di dunia nyata, foto bareng tanpa dipisah sinyal, dan merayakan ultah selanjutnya berdampingan.',
+      icon: '💙',
+      badge: 'WISH 03',
+      title: 'Sehat & Selalu Bahagia',
+      text: 'Semoga Pasya selalu diberi kesehatan, pikiran yang tenang, dan hari-hari yang dikelilingi orang-orang baik yang tulus mendukungmu.',
       gradient: 'linear-gradient(135deg, rgba(122,154,96,0.2), rgba(224,242,254,0.4))',
     },
     {
-      icon: '💍',
-      badge: 'DREAM 04',
-      title: 'Building Our Forever',
-      text: 'Merawat komitmen, kehangatan, dan rasa percaya ini dengan kuat sampai waktu membawa kita pada masa depan yang indah bersama.',
+      icon: '📸',
+      badge: 'WISH 04',
+      title: 'Momen & Kenangan Baru',
+      text: 'Semoga kita bisa terus kumpul, ketawa bareng hal-hal receh, dan nambah lebih banyak foto kenangan seru ke depannya.',
       gradient: 'linear-gradient(135deg, rgba(59,130,246,0.2), rgba(163,201,133,0.35))',
     },
   ];
@@ -191,7 +191,7 @@ function ImpianTab() {
         <h4 style={{
           fontFamily: 'var(--font-display)', fontSize: '1.4rem', color: '#1e40af',
           lineHeight: 1.2
-        }}>Harapan & Masa Depan 🌿</h4>
+        }}>Harapan di Usia 16 ✨</h4>
       </div>
 
       {dreams.map((item, i) => (
@@ -282,11 +282,11 @@ function WishesTab() {
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
         {[
-          <span>Semoga di usiamu yang ke-21 ini, James selalu diberikan kesehatan, kelancaran rezeki, dan perlindungan di mana pun kamu berada. 🤲🏻💖</span>,
-          <span>May your days be filled with endless joy and peace, and may the distance never fade that sweet, beautiful smile of yours! ✨</span>,
-          <span>Semoga rasa rindu di antara kita selalu jadi penguat ikatan cinta dan kedewasaan hubungan kita setiap harinya. 🌸</span>,
-          <span>May all your dreams, ambitions, and wishes at 21 come true beautifully, one by one. 🥂</span>,
-          <span>Terima kasih udah bertahan dan selalu memperjuangkan hubungan LDR ini bareng aku. Happy 21st Birthday, my love! 🎂🎁💝</span>
+          <span>Semoga di usia 16 ini, Pasya selalu diberikan kesehatan, keselamatan, dan perlindungan di mana pun berada. 🤲🏻💙</span>,
+          <span>Semoga setiap langkah dan keputusanmu selalu dilancarkan serta membawa ke arah yang terbaik. ✨</span>,
+          <span>Semoga makin banyak alasan untuk tersenyum dan makin sedikit hal yang bikin khawatir. 🌟</span>,
+          <span>Semoga semua cita-cita, rencana baik, dan doa-doamu satu per satu bisa terwujud dengan indah. 🎉</span>,
+          <span>Tetap jadi diri sendiri yang hangat dan menyenangkan. Happy Sweet 16th Birthday, Pasya! 🎂🎁💫</span>
         ].map((item, i) => (
           <div key={i} ref={(el) => itemsRef.current.push(el)} style={{
             display: 'flex', gap: 12, alignItems: 'flex-start',
@@ -346,7 +346,7 @@ export default function LoveLetter({ onNext }) {
 
   const tabs = [
     { id: 'letter', label: '💌 Surat' },
-    { id: 'reasons', label: '🌿 Harapan' },
+    { id: 'reasons', label: '🌟 Harapan' },
     { id: 'wishes', label: '✨ Doa' },
   ];
 
@@ -367,7 +367,7 @@ export default function LoveLetter({ onNext }) {
             border: '2px dashed #7a9a60', borderRadius: 6,
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             fontSize: '1.2rem', opacity: 0.85,
-          }}>🍵</div>
+          }}>🎂</div>
 
           {/* Wax Seal */}
           <div ref={sealRef} className="anim-breathe" style={{
@@ -382,10 +382,10 @@ export default function LoveLetter({ onNext }) {
 
           <h2 style={{
             fontFamily: 'var(--font-display)', fontSize: '1.85rem', color: 'var(--berry)', marginBottom: 6,
-          }}>Surat Ulang Tahun</h2>
+          }}>Surat Sweet 16</h2>
           <p style={{
             fontFamily: 'var(--font-cute)', fontSize: '0.84rem', color: '#2563eb', fontWeight: 600,
-          }}>Untuk James 🍵✨</p>
+          }}>Untuk Pasya ✨💙</p>
 
           <div style={{
             marginTop: 24, fontSize: '0.75rem', fontWeight: 700,
@@ -411,10 +411,10 @@ export default function LoveLetter({ onNext }) {
             <h1 style={{
               fontFamily: 'var(--font-display)', fontSize: '1.85rem', color: '#1e40af',
               lineHeight: 1.15, marginBottom: 4,
-            }}>Happy Birthday, James! 🎂✨</h1>
+            }}>Happy Birthday, Pasya! 🎂✨</h1>
             <p style={{
               fontFamily: 'var(--font-cute)', fontSize: '0.78rem', color: '#4a6b34', fontWeight: 600,
-            }}>Pesan hangat dan doa terbaik di usiamu yang ke-21 🌿</p>
+            }}>Pesan hangat dan doa terbaik di usiamu yang ke-16 💙</p>
           </div>
 
           {/* Navigation */}

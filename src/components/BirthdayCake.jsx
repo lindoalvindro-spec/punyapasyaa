@@ -131,20 +131,20 @@ export default function BirthdayCake({ onShowGallery }) {
         });
       }
 
-      fire(0.25, { spread: 26, startVelocity: 55, colors: ['#d4a359', '#e85d88', '#f497b5'] });
-      fire(0.2, { spread: 60, colors: ['#ffffff', '#f7e7c4', '#c83b64'] });
+      fire(0.25, { spread: 26, startVelocity: 55, colors: ['#3b82f6', '#7a9a60', '#93c5fd'] });
+      fire(0.2, { spread: 60, colors: ['#ffffff', '#fde68a', '#60a5fa'] });
       fire(0.35, { spread: 100, decay: 0.91, scalar: 0.8 });
-      fire(0.1, { spread: 120, startVelocity: 25, decay: 0.92, colors: ['#ffe4e1', '#ffc0cb', '#ffffff'] });
+      fire(0.1, { spread: 120, startVelocity: 25, decay: 0.92, colors: ['#dbeafe', '#a3c985', '#ffffff'] });
       fire(0.1, { spread: 120, startVelocity: 45 });
     }, 450);
   };
 
   const bgParticles = [
-    { emoji: '🍵', top: '10%', left: '8%', size: '1.2rem' },
-    { emoji: '🍃', top: '18%', right: '10%', size: '1rem' },
+    { emoji: '🎂', top: '10%', left: '8%', size: '1.2rem' },
+    { emoji: '✨', top: '18%', right: '10%', size: '1rem' },
     { emoji: '⭐', top: '40%', left: '5%', size: '0.9rem' },
     { emoji: '💙', top: '55%', right: '6%', size: '1.1rem' },
-    { emoji: '🌿', bottom: '25%', left: '10%', size: '1rem' },
+    { emoji: '🎉', bottom: '25%', left: '10%', size: '1rem' },
     { emoji: '👑', bottom: '20%', right: '12%', size: '1.2rem' },
   ];
 
@@ -179,14 +179,14 @@ export default function BirthdayCake({ onShowGallery }) {
             <h2 style={{
               fontFamily: 'var(--font-display)', fontSize: '2rem', color: 'var(--berry)',
               lineHeight: 1.15, marginBottom: 4
-            }}>Make a Wish, James 🍵✨</h2>
+            }}>Make a Wish, Pasya ✨</h2>
             <Sparkles size={18} color="#3b82f6" />
           </div>
           <p style={{
             fontFamily: 'var(--font-cute)', fontSize: '0.84rem', color: '#2563eb',
             fontWeight: 600, margin: 0, opacity: 0.9, transition: 'all 0.3s ease'
           }}>
-            {lit ? 'Ketuk lilin untuk memadamkan apinya 🕯️' : '✨ Doa dan harapanmu telah terpanjatkan 🌿'}
+            {lit ? 'Ketuk lilin untuk meniupnya & buat harapan di usia 16 🕯️' : '✨ Semoga semua harapan terbaikmu terwujud, Pasya! 💙'}
           </p>
         </div>
 
@@ -250,9 +250,9 @@ export default function BirthdayCake({ onShowGallery }) {
             boxShadow: 'inset 0 4px 10px rgba(255,255,255,0.6), 0 6px 16px rgba(15,23,42,0.15)',
             display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, zIndex: 4,
           }}>
-            <span style={{ fontSize: '1rem', filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.15))' }}>🍵</span>
-            <span style={{ fontSize: '1rem', filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.15))' }}>🍃</span>
-            <span style={{ fontSize: '1rem', filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.15))' }}>🍵</span>
+            <span style={{ fontSize: '1rem', filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.15))' }}>🎉</span>
+            <span style={{ fontSize: '1rem', filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.15))' }}>✨</span>
+            <span style={{ fontSize: '1rem', filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.15))' }}>🎉</span>
           </div>
 
           {/* Elegant Cream Drips */}
@@ -269,7 +269,7 @@ export default function BirthdayCake({ onShowGallery }) {
             ))}
           </div>
 
-          {/* Bottom Tier (Ocean & Matcha Cream Tier) */}
+          {/* Bottom Tier (Ocean & Sage Cream Tier) */}
           <div style={{
             position: 'absolute', top: 110, left: '50%', transform: 'translateX(-50%)',
             width: 216, height: 72, borderRadius: '22px',
@@ -288,7 +288,7 @@ export default function BirthdayCake({ onShowGallery }) {
                 fontFamily: 'var(--font-display)', fontSize: '1.35rem', color: '#1e40af',
                 fontWeight: 700, letterSpacing: '0.5px', margin: 0, lineHeight: 1.1
               }}>
-                Happy Birthday James! 🍵💙
+                Sweet 16 Pasya! 🎉💙
               </span>
             </div>
           </div>
